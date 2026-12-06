@@ -1,6 +1,13 @@
 {
   "events": [
     {
+      "title": "SF&#8217;s Holiday Craft Markets &#038; Gift Fairs 2026",
+      "link": "https://sf.funcheap.com/city-guide/holiday-gift-fairs-indie-shopping/",
+      "start_date": "2026-12-04",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
       "title": "San Francisco &#8220;How to Volunteer&#8221; for the Holidays 2026 Guide",
       "link": "https://sf.funcheap.com/city-guide/holiday-volunteering-guide/",
       "start_date": "2026-12-03",
@@ -25,6 +32,13 @@
       "title": "Where to Get Free Sand Bags in San Francisco (Updated 2026)",
       "link": "https://sf.funcheap.com/city-guide/free-sand-bags-san-francisco/",
       "start_date": "2026-11-22",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
+      "title": "SF Bay Area&#8217;s Most Festive Christmas Bars for 2026",
+      "link": "https://sf.funcheap.com/city-guide/sf-bay-areas-festive-christmas-bars/",
+      "start_date": "2026-11-20",
       "venue": "San Francisco",
       "is_free": true
     },
@@ -1436,20 +1450,6 @@
       "is_free": true
     },
     {
-      "title": "SF&#8217;s Holiday Craft Markets &#038; Gift Fairs 2025",
-      "link": "https://sf.funcheap.com/city-guide/holiday-gift-fairs-indie-shopping/",
-      "start_date": "2025-11-20",
-      "venue": "San Francisco",
-      "is_free": true
-    },
-    {
-      "title": "SF Bay Area&#8217;s Most Festive Christmas Bars for 2025",
-      "link": "https://sf.funcheap.com/city-guide/sf-bay-areas-festive-christmas-bars/",
-      "start_date": "2025-11-20",
-      "venue": "San Francisco",
-      "is_free": true
-    },
-    {
       "title": "San Francisco&#8217;s Cozy Winter Bars with Fireplaces (2025)",
       "link": "https://sf.funcheap.com/city-guide/san-franciscos-cozy-winter-bars-fireplaces/",
       "start_date": "2025-11-18",
@@ -2101,5 +2101,5 @@
       "is_free": true
     }
   ],
-  "updated_at": "2026-12-05 05:43 UTC"
+  "updated_at": "2026-12-06 05:26 UTC"
 }
