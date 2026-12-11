@@ -1,6 +1,13 @@
 {
   "events": [
     {
+      "title": "Free Parking in Golden Gate Park Ending January 1, 2027",
+      "link": "https://sf.funcheap.com/city-guide/free-parking-golden-gate-park/",
+      "start_date": "2026-12-10",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
       "title": "San Francisco December Festivals &#038; Street Fairs 2026",
       "link": "https://sf.funcheap.com/city-guide/december-street-fairs-festivals/",
       "start_date": "2026-12-09",
@@ -67,13 +74,6 @@
       "title": "Holiday Ice Skating Rinks in San Francisco &#038; Bay Area (Winter 2026-27)",
       "link": "https://sf.funcheap.com/city-guide/ice-skate-bay-area/",
       "start_date": "2026-11-13",
-      "venue": "San Francisco",
-      "is_free": true
-    },
-    {
-      "title": "Free Parking in Golden Gate Park Ending January 1, 2027",
-      "link": "https://sf.funcheap.com/city-guide/free-parking-golden-gate-park/",
-      "start_date": "2026-11-09",
       "venue": "San Francisco",
       "is_free": true
     },
@@ -1450,7 +1450,7 @@
       "is_free": true
     },
     {
-      "title": "San Francisco&#8217;s Cozy Winter Bars with Fireplaces (2025)",
+      "title": "San Francisco&#8217;s Cozy Winter Bars with Fireplaces (2026)",
       "link": "https://sf.funcheap.com/city-guide/san-franciscos-cozy-winter-bars-fireplaces/",
       "start_date": "2025-11-18",
       "venue": "San Francisco",
@@ -2101,5 +2101,5 @@
       "is_free": true
     }
   ],
-  "updated_at": "2026-12-10 12:36 UTC"
+  "updated_at": "2026-12-11 13:17 UTC"
 }
