@@ -1,6 +1,27 @@
 {
   "events": [
     {
+      "title": "Stern Grove Announces First Concert of 2027 w/ E-40",
+      "link": "https://sf.funcheap.com/city-guide/stern-grove-announces-87th-season-return-2/",
+      "start_date": "2026-12-14",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
+      "title": "San Francisco&#8217;s Cozy Winter Bars with Fireplaces (2026)",
+      "link": "https://sf.funcheap.com/city-guide/san-franciscos-cozy-winter-bars-fireplaces/",
+      "start_date": "2026-12-14",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
+      "title": "This is SF&#8217;s New 5-Acre Embarcadero Waterfront Park",
+      "link": "https://sf.funcheap.com/city-guide/sf-unveils-final-design-5acre-embarcadero-waterfront-park/",
+      "start_date": "2026-12-13",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
       "title": "Free Parking in Golden Gate Park Ending January 1, 2027",
       "link": "https://sf.funcheap.com/city-guide/free-parking-golden-gate-park/",
       "start_date": "2026-12-10",
@@ -514,13 +535,6 @@
     {
       "title": "SF Getting Giant Rainbow Laser Light Show w/ 49 Beams",
       "link": "https://sf.funcheap.com/city-guide/sf-giant-sky-laser-show-city/",
-      "start_date": "2026-06-18",
-      "venue": "San Francisco",
-      "is_free": true
-    },
-    {
-      "title": "This is SF&#8217;s New 5-Acre Embarcadero Waterfront Park",
-      "link": "https://sf.funcheap.com/city-guide/sf-unveils-final-design-5acre-embarcadero-waterfront-park/",
       "start_date": "2026-06-18",
       "venue": "San Francisco",
       "is_free": true
@@ -1450,13 +1464,6 @@
       "is_free": true
     },
     {
-      "title": "San Francisco&#8217;s Cozy Winter Bars with Fireplaces (2026)",
-      "link": "https://sf.funcheap.com/city-guide/san-franciscos-cozy-winter-bars-fireplaces/",
-      "start_date": "2025-11-18",
-      "venue": "San Francisco",
-      "is_free": true
-    },
-    {
       "title": "SF&#8217;s 150ft &#8220;SkyStar&#8221; Wheel Gets 18-Month Extension",
       "link": "https://sf.funcheap.com/city-guide/sfs-150ft-skystar-wheel-18month-extension/",
       "start_date": "2025-11-13",
@@ -2092,14 +2099,7 @@
       "start_date": "2025-07-07",
       "venue": "San Francisco",
       "is_free": true
-    },
-    {
-      "title": "SF’s Historic Golf Course Turns 100",
-      "link": "https://sf.funcheap.com/city-guide/sfs-historic-harding-park-golf-turns-100/",
-      "start_date": "2025-07-06",
-      "venue": "San Francisco",
-      "is_free": true
     }
   ],
-  "updated_at": "2026-12-14 12:00 UTC"
+  "updated_at": "2026-12-15 17:58 UTC"
 }
