@@ -1,6 +1,13 @@
 {
   "events": [
     {
+      "title": "SF Bay Area&#8217;s Most Festive Christmas Bars for 2026",
+      "link": "https://sf.funcheap.com/city-guide/sf-bay-areas-festive-christmas-bars/",
+      "start_date": "2026-12-16",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
       "title": "Stern Grove Announces First Concert of 2027 w/ E-40",
       "link": "https://sf.funcheap.com/city-guide/stern-grove-announces-87th-season-return-2/",
       "start_date": "2026-12-14",
@@ -32,6 +39,13 @@
       "title": "San Francisco December Festivals &#038; Street Fairs 2026",
       "link": "https://sf.funcheap.com/city-guide/december-street-fairs-festivals/",
       "start_date": "2026-12-09",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
+      "title": "Free &#038; Late Night Rides Home for New Year&#8217;s Eve 2026-27",
+      "link": "https://sf.funcheap.com/city-guide/free-late-night-rides-home-years-eve/",
+      "start_date": "2026-12-07",
       "venue": "San Francisco",
       "is_free": true
     },
@@ -71,16 +85,16 @@
       "is_free": true
     },
     {
-      "title": "SF Bay Area&#8217;s Most Festive Christmas Bars for 2026",
-      "link": "https://sf.funcheap.com/city-guide/sf-bay-areas-festive-christmas-bars/",
-      "start_date": "2026-11-20",
+      "title": "How to Volunteer for Thanksgiving 2026 in SF",
+      "link": "https://sf.funcheap.com/city-guide/thanksgiving-volunteering-guide/",
+      "start_date": "2026-11-18",
       "venue": "San Francisco",
       "is_free": true
     },
     {
-      "title": "How to Volunteer for Thanksgiving 2026 in SF",
-      "link": "https://sf.funcheap.com/city-guide/thanksgiving-volunteering-guide/",
-      "start_date": "2026-11-18",
+      "title": "San Francisco&#8217;s Winter Festivals &#038; Street Fairs (2026/27)",
+      "link": "https://sf.funcheap.com/city-guide/san-franciscos-winter-festivals-street-fairs/",
+      "start_date": "2026-11-17",
       "venue": "San Francisco",
       "is_free": true
     },
@@ -1282,13 +1296,6 @@
       "is_free": true
     },
     {
-      "title": "Free &#038; Late Night Rides Home for New Year&#8217;s Eve 2025-26",
-      "link": "https://sf.funcheap.com/city-guide/free-late-night-rides-home-years-eve-202425/",
-      "start_date": "2025-12-31",
-      "venue": "San Francisco",
-      "is_free": true
-    },
-    {
       "title": "SF Honors Beloved Albino Alligator w/ Golden Gate Park Celebration (Jan. 18)",
       "link": "https://sf.funcheap.com/city-guide/sf-honors-beloved-albino-alligator-golden-gate-park-celebration-jan-18/",
       "start_date": "2025-12-24",
@@ -2092,14 +2099,7 @@
       "start_date": "2025-07-10",
       "venue": "San Francisco",
       "is_free": true
-    },
-    {
-      "title": "SF’s Giant Rare Stinky “Corpse Flower” is Blooming!",
-      "link": "https://sf.funcheap.com/city-guide/sfs-giant-rare-stinky-corpse-flower-bloom/",
-      "start_date": "2025-07-07",
-      "venue": "San Francisco",
-      "is_free": true
     }
   ],
-  "updated_at": "2026-12-17 04:21 UTC"
+  "updated_at": "2026-12-18 03:40 UTC"
 }
