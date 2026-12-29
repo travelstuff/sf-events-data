@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "title": "New Year&#8217;s Eve Guide 2026-27",
+      "link": "https://sf.funcheap.com/city-guide/years-eve-party-guide-2/",
+      "start_date": "2026-12-28",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
+      "title": "20 Fun Things to Do on New Year&#8217;s Day 2027 Around the Bay Area",
+      "link": "https://sf.funcheap.com/city-guide/new-years-day/",
+      "start_date": "2026-12-28",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
       "title": "Free Museum Days in San Francisco + Bay Area (2027)",
       "link": "https://sf.funcheap.com/city-guide/monthly-free-museum-days/",
       "start_date": "2026-12-27",
@@ -2085,21 +2099,7 @@
       "start_date": "2025-07-11",
       "venue": "San Francisco",
       "is_free": true
-    },
-    {
-      "title": "SF&#8217;s Brand New 1.5 Acre &#8220;Outpost&#8221; Picnic Meadow Opening at Presdio Tunnel Tops",
-      "link": "https://sf.funcheap.com/city-guide/sfs-brand-15-acre-outpost-picnic-meadow-opening-presdio-tunnel-tops/",
-      "start_date": "2025-07-11",
-      "venue": "San Francisco",
-      "is_free": true
-    },
-    {
-      "title": "Free Oakland–Alameda Water Shuttle Expands Service to 6 Days a Week",
-      "link": "https://sf.funcheap.com/city-guide/free-oaklandalameda-water-shuttle-expands-service-6-days-week/",
-      "start_date": "2025-07-11",
-      "venue": "San Francisco",
-      "is_free": true
     }
   ],
-  "updated_at": "2026-12-28 04:22 UTC"
+  "updated_at": "2026-12-29 05:39 UTC"
 }
