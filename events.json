@@ -1,7 +1,14 @@
 {
   "events": [
     {
-      "title": "New Year&#8217;s Eve Guide 2026-27",
+      "title": "Free &#038; Late Night Rides Home for New Year&#8217;s Eve 2026-27",
+      "link": "https://sf.funcheap.com/city-guide/free-late-night-rides-home-years-eve/",
+      "start_date": "2026-12-29",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
+      "title": "New Year&#8217;s Eve Events Guide 2026-27 (San Francisco + Bay Area)",
       "link": "https://sf.funcheap.com/city-guide/years-eve-party-guide-2/",
       "start_date": "2026-12-28",
       "venue": "San Francisco",
@@ -78,13 +85,6 @@
       "is_free": true
     },
     {
-      "title": "Free &#038; Late Night Rides Home for New Year&#8217;s Eve 2026-27",
-      "link": "https://sf.funcheap.com/city-guide/free-late-night-rides-home-years-eve/",
-      "start_date": "2026-12-07",
-      "venue": "San Francisco",
-      "is_free": true
-    },
-    {
       "title": "SF&#8217;s Holiday Craft Markets &#038; Gift Fairs 2026",
       "link": "https://sf.funcheap.com/city-guide/holiday-gift-fairs-indie-shopping/",
       "start_date": "2026-12-04",
@@ -95,6 +95,13 @@
       "title": "San Francisco &#8220;How to Volunteer&#8221; for the Holidays 2026 Guide",
       "link": "https://sf.funcheap.com/city-guide/holiday-volunteering-guide/",
       "start_date": "2026-12-03",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
+      "title": "San Francisco November Festivals &#038; Street Fairs (2026)",
+      "link": "https://sf.funcheap.com/city-guide/november-street-fairs-festivals/",
+      "start_date": "2026-11-30",
       "venue": "San Francisco",
       "is_free": true
     },
@@ -144,13 +151,6 @@
       "title": "How to Get the NY Times for Free (Updated for 2026/2027)",
       "link": "https://sf.funcheap.com/city-guide/ny-times-free/",
       "start_date": "2026-11-08",
-      "venue": "San Francisco",
-      "is_free": true
-    },
-    {
-      "title": "San Francisco November Festivals &#038; Street Fairs (2026)",
-      "link": "https://sf.funcheap.com/city-guide/november-street-fairs-festivals/",
-      "start_date": "2026-10-29",
       "venue": "San Francisco",
       "is_free": true
     },
@@ -2101,5 +2101,5 @@
       "is_free": true
     }
   ],
-  "updated_at": "2026-12-29 05:39 UTC"
+  "updated_at": "2026-12-30 04:39 UTC"
 }
