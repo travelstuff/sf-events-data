@@ -15,7 +15,7 @@
       "is_free": true
     },
     {
-      "title": "20 Fun Things to Do on New Year&#8217;s Day 2027 Around the Bay Area",
+      "title": "30+ Fun Things to Do on New Year&#8217;s Day 2027 Around the Bay Area",
       "link": "https://sf.funcheap.com/city-guide/new-years-day/",
       "start_date": "2026-12-28",
       "venue": "San Francisco",
@@ -249,6 +249,13 @@
       "title": "SF&#8217;s &#8220;Fleet Week&#8221; 2026 Air Show + Full Schedule (Oct. 4-12)",
       "link": "https://sf.funcheap.com/city-guide/sfs-fleet-week-festival-guide/",
       "start_date": "2026-10-03",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
+      "title": "San Francisco January Festivals &#038; Street Fairs 2027",
+      "link": "https://sf.funcheap.com/city-guide/san-francisco-january-festivals-street-fairs/",
+      "start_date": "2026-10-02",
       "venue": "San Francisco",
       "is_free": true
     },
@@ -1289,13 +1296,6 @@
       "is_free": true
     },
     {
-      "title": "San Francisco January Festivals &#038; Street Fairs 2026",
-      "link": "https://sf.funcheap.com/city-guide/san-francisco-january-festivals-street-fairs/",
-      "start_date": "2026-01-02",
-      "venue": "San Francisco",
-      "is_free": true
-    },
-    {
       "title": "SF Getting New 15-Story &#8220;Affordable&#8221; LGBTQ+ Senior Housing",
       "link": "https://sf.funcheap.com/city-guide/sfs-longempty-market-st-lot-affordable-lgbtq-senior-housing/",
       "start_date": "2026-01-01",
@@ -2101,5 +2101,5 @@
       "is_free": true
     }
   ],
-  "updated_at": "2026-12-30 04:39 UTC"
+  "updated_at": "2026-12-31 04:45 UTC"
 }
