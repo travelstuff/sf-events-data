@@ -1,16 +1,16 @@
 {
   "events": [
     {
-      "title": "Free &#038; Late Night Rides Home for New Year&#8217;s Eve 2026-27",
-      "link": "https://sf.funcheap.com/city-guide/free-late-night-rides-home-years-eve/",
-      "start_date": "2026-12-29",
+      "title": "New Year&#8217;s Eve Events Guide 2026-27 (San Francisco + Bay Area)",
+      "link": "https://sf.funcheap.com/city-guide/years-eve-party-guide-2/",
+      "start_date": "2026-12-30",
       "venue": "San Francisco",
       "is_free": true
     },
     {
-      "title": "New Year&#8217;s Eve Events Guide 2026-27 (San Francisco + Bay Area)",
-      "link": "https://sf.funcheap.com/city-guide/years-eve-party-guide-2/",
-      "start_date": "2026-12-28",
+      "title": "Free &#038; Late Night Rides Home for New Year&#8217;s Eve 2026-27",
+      "link": "https://sf.funcheap.com/city-guide/free-late-night-rides-home-years-eve/",
+      "start_date": "2026-12-29",
       "venue": "San Francisco",
       "is_free": true
     },
@@ -88,6 +88,13 @@
       "title": "SF&#8217;s Holiday Craft Markets &#038; Gift Fairs 2026",
       "link": "https://sf.funcheap.com/city-guide/holiday-gift-fairs-indie-shopping/",
       "start_date": "2026-12-04",
+      "venue": "San Francisco",
+      "is_free": true
+    },
+    {
+      "title": "",
+      "link": "https://sf.funcheap.com/city-guide/1653192/",
+      "start_date": "2026-12-03",
       "venue": "San Francisco",
       "is_free": true
     },
@@ -2092,14 +2099,7 @@
       "start_date": "2025-07-11",
       "venue": "San Francisco",
       "is_free": true
-    },
-    {
-      "title": "Chava’s Closes After 24 Years Serving Homestyle Mexican Food in the Mission",
-      "link": "https://sf.funcheap.com/city-guide/chavas-closes-24-years-serving-homestyle-mexican-food-mission/",
-      "start_date": "2025-07-11",
-      "venue": "San Francisco",
-      "is_free": true
     }
   ],
-  "updated_at": "2026-12-31 04:45 UTC"
+  "updated_at": "2027-01-01 05:00 UTC"
 }
